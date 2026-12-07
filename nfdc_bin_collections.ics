@@ -6,23 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:♻️ NFDC Bin Collections - The Hummicks
 X-WR-TIMEZONE:Europe/London
 BEGIN:VEVENT
-UID:nfdc-the-hummicks-20261207@local
-DTSTAMP:20261130T165209Z
-SUMMARY:🍽️♻️ Bins: Food\, Recycle
-DESCRIPTION:Area: The Hummicks.\n\nCollections:\nFood 23L - Brown food recy
- cling caddy (weekly).\nRecycle 240L - Green-lid recycle bin (fortnightly).
-DTSTART;TZID=Europe/London:20261207T070000
-DTEND;TZID=Europe/London:20261207T080000
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Put bins out for tomorrow
-TRIGGER:-PT13H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:nfdc-the-hummicks-20261214@local
-DTSTAMP:20261130T165209Z
+DTSTAMP:20261207T165631Z
 SUMMARY:🍽️🗑️ Bins: Food\, General
 DESCRIPTION:Area: The Hummicks.\n\nCollections:\nFood 23L - Brown food recy
  cling caddy (weekly).\nGeneral 180L - Black-lid rubbish bin (fortnightly).
@@ -37,7 +22,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:nfdc-the-hummicks-20261221@local
-DTSTAMP:20261130T165209Z
+DTSTAMP:20261207T165631Z
 SUMMARY:🍽️♻️ Bins: Food\, Recycle
 DESCRIPTION:Area: The Hummicks.\n\nCollections:\nFood 23L - Brown food recy
  cling caddy (weekly).\nRecycle 240L - Green-lid recycle bin (fortnightly).
@@ -52,7 +37,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:nfdc-the-hummicks-20261229@local
-DTSTAMP:20261130T165209Z
+DTSTAMP:20261207T165631Z
 SUMMARY:🍽️🗑️🫙 Bins: Food\, General\, Glass
 DESCRIPTION:Area: The Hummicks.\n\nCollections:\nFood 23L - Brown food recy
  cling caddy (weekly).\nGeneral 180L - Black-lid rubbish bin (fortnightly).
@@ -68,7 +53,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:nfdc-the-hummicks-20270105@local
-DTSTAMP:20261130T165209Z
+DTSTAMP:20261207T165631Z
 SUMMARY:🍽️♻️ Bins: Food\, Recycle
 DESCRIPTION:Area: The Hummicks.\n\nCollections:\nFood 23L - Brown food recy
  cling caddy (weekly).\nRecycle 240L - Green-lid recycle bin (fortnightly).
@@ -83,7 +68,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:nfdc-the-hummicks-20270111@local
-DTSTAMP:20261130T165209Z
+DTSTAMP:20261207T165631Z
 SUMMARY:🍽️🗑️ Bins: Food\, General
 DESCRIPTION:Area: The Hummicks.\n\nCollections:\nFood 23L - Brown food recy
  cling caddy (weekly).\nGeneral 180L - Black-lid rubbish bin (fortnightly).
@@ -97,43 +82,13 @@ TRIGGER:-PT13H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:nfdc-the-hummicks-20270117@local
-DTSTAMP:20261130T165209Z
-SUMMARY:🍽️ Bins: Food
+UID:nfdc-the-hummicks-20270118@local
+DTSTAMP:20261207T165631Z
+SUMMARY:🍽️♻️ Bins: Food\, Recycle
 DESCRIPTION:Area: The Hummicks.\n\nCollections:\nFood 23L - Brown food recy
- cling caddy (weekly).
-DTSTART;TZID=Europe/London:20270117T070000
-DTEND;TZID=Europe/London:20270117T080000
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Put bins out for tomorrow
-TRIGGER:-PT13H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:nfdc-the-hummicks-20270119@local
-DTSTAMP:20261130T165209Z
-SUMMARY:♻️ Bins: Recycle
-DESCRIPTION:Area: The Hummicks.\n\nCollections:\nRecycle 240L - Green-lid r
- ecycle bin (fortnightly).
-DTSTART;TZID=Europe/London:20270119T070000
-DTEND;TZID=Europe/London:20270119T080000
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Put bins out for tomorrow
-TRIGGER:-PT13H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:nfdc-the-hummicks-20270123@local
-DTSTAMP:20261130T165209Z
-SUMMARY:🍽️ Bins: Food
-DESCRIPTION:Area: The Hummicks.\n\nCollections:\nFood 23L - Brown food recy
- cling caddy (weekly).
-DTSTART;TZID=Europe/London:20270123T070000
-DTEND;TZID=Europe/London:20270123T080000
+ cling caddy (weekly).\nRecycle 240L - Green-lid recycle bin (fortnightly).
+DTSTART;TZID=Europe/London:20270118T070000
+DTEND;TZID=Europe/London:20270118T080000
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -143,10 +98,10 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:nfdc-the-hummicks-20270124@local
-DTSTAMP:20261130T165209Z
-SUMMARY:🗑️ Bins: General
-DESCRIPTION:Area: The Hummicks.\n\nCollections:\nGeneral 180L - Black-lid r
- ubbish bin (fortnightly).
+DTSTAMP:20261207T165631Z
+SUMMARY:🍽️🗑️ Bins: Food\, General
+DESCRIPTION:Area: The Hummicks.\n\nCollections:\nFood 23L - Brown food recy
+ cling caddy (weekly).\nGeneral 180L - Black-lid rubbish bin (fortnightly).
 DTSTART;TZID=Europe/London:20270124T070000
 DTEND;TZID=Europe/London:20270124T080000
 TRANSP:TRANSPARENT
@@ -158,7 +113,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:nfdc-the-hummicks-20270126@local
-DTSTAMP:20261130T165209Z
+DTSTAMP:20261207T165631Z
 SUMMARY:🫙 Bins: Glass
 DESCRIPTION:Area: The Hummicks.\n\nCollections:\nGlass Box - Glass box (4 w
  eekly).
@@ -172,13 +127,13 @@ TRIGGER:-PT13H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:nfdc-the-hummicks-20270129@local
-DTSTAMP:20261130T165209Z
+UID:nfdc-the-hummicks-20270130@local
+DTSTAMP:20261207T165631Z
 SUMMARY:🍽️ Bins: Food
 DESCRIPTION:Area: The Hummicks.\n\nCollections:\nFood 23L - Brown food recy
  cling caddy (weekly).
-DTSTART;TZID=Europe/London:20270129T070000
-DTEND;TZID=Europe/London:20270129T080000
+DTSTART;TZID=Europe/London:20270130T070000
+DTEND;TZID=Europe/London:20270130T080000
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -187,13 +142,13 @@ TRIGGER:-PT13H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:nfdc-the-hummicks-20270202@local
-DTSTAMP:20261130T165209Z
+UID:nfdc-the-hummicks-20270131@local
+DTSTAMP:20261207T165631Z
 SUMMARY:♻️ Bins: Recycle
 DESCRIPTION:Area: The Hummicks.\n\nCollections:\nRecycle 240L - Green-lid r
  ecycle bin (fortnightly).
-DTSTART;TZID=Europe/London:20270202T070000
-DTEND;TZID=Europe/London:20270202T080000
+DTSTART;TZID=Europe/London:20270131T070000
+DTEND;TZID=Europe/London:20270131T080000
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -202,13 +157,13 @@ TRIGGER:-PT13H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:nfdc-the-hummicks-20270204@local
-DTSTAMP:20261130T165209Z
+UID:nfdc-the-hummicks-20270205@local
+DTSTAMP:20261207T165631Z
 SUMMARY:🍽️ Bins: Food
 DESCRIPTION:Area: The Hummicks.\n\nCollections:\nFood 23L - Brown food recy
  cling caddy (weekly).
-DTSTART;TZID=Europe/London:20270204T070000
-DTEND;TZID=Europe/London:20270204T080000
+DTSTART;TZID=Europe/London:20270205T070000
+DTEND;TZID=Europe/London:20270205T080000
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -218,7 +173,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:nfdc-the-hummicks-20270206@local
-DTSTAMP:20261130T165209Z
+DTSTAMP:20261207T165631Z
 SUMMARY:🗑️ Bins: General
 DESCRIPTION:Area: The Hummicks.\n\nCollections:\nGeneral 180L - Black-lid r
  ubbish bin (fortnightly).
@@ -232,13 +187,13 @@ TRIGGER:-PT13H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:nfdc-the-hummicks-20270210@local
-DTSTAMP:20261130T165209Z
+UID:nfdc-the-hummicks-20270211@local
+DTSTAMP:20261207T165631Z
 SUMMARY:🍽️ Bins: Food
 DESCRIPTION:Area: The Hummicks.\n\nCollections:\nFood 23L - Brown food recy
  cling caddy (weekly).
-DTSTART;TZID=Europe/London:20270210T070000
-DTEND;TZID=Europe/London:20270210T080000
+DTSTART;TZID=Europe/London:20270211T070000
+DTEND;TZID=Europe/London:20270211T080000
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -247,13 +202,28 @@ TRIGGER:-PT13H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:nfdc-the-hummicks-20270216@local
-DTSTAMP:20261130T165209Z
-SUMMARY:🍽️♻️ Bins: Food\, Recycle
+UID:nfdc-the-hummicks-20270213@local
+DTSTAMP:20261207T165631Z
+SUMMARY:♻️ Bins: Recycle
+DESCRIPTION:Area: The Hummicks.\n\nCollections:\nRecycle 240L - Green-lid r
+ ecycle bin (fortnightly).
+DTSTART;TZID=Europe/London:20270213T070000
+DTEND;TZID=Europe/London:20270213T080000
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Put bins out for tomorrow
+TRIGGER:-PT13H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nfdc-the-hummicks-20270217@local
+DTSTAMP:20261207T165631Z
+SUMMARY:🍽️ Bins: Food
 DESCRIPTION:Area: The Hummicks.\n\nCollections:\nFood 23L - Brown food recy
- cling caddy (weekly).\nRecycle 240L - Green-lid recycle bin (fortnightly).
-DTSTART;TZID=Europe/London:20270216T070000
-DTEND;TZID=Europe/London:20270216T080000
+ cling caddy (weekly).
+DTSTART;TZID=Europe/London:20270217T070000
+DTEND;TZID=Europe/London:20270217T080000
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -263,7 +233,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:nfdc-the-hummicks-20270219@local
-DTSTAMP:20261130T165209Z
+DTSTAMP:20261207T165631Z
 SUMMARY:🗑️ Bins: General
 DESCRIPTION:Area: The Hummicks.\n\nCollections:\nGeneral 180L - Black-lid r
  ubbish bin (fortnightly).
@@ -277,26 +247,11 @@ TRIGGER:-PT13H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:nfdc-the-hummicks-20270222@local
-DTSTAMP:20261130T165209Z
-SUMMARY:🍽️ Bins: Food
-DESCRIPTION:Area: The Hummicks.\n\nCollections:\nFood 23L - Brown food recy
- cling caddy (weekly).
-DTSTART;TZID=Europe/London:20270222T070000
-DTEND;TZID=Europe/London:20270222T080000
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Put bins out for tomorrow
-TRIGGER:-PT13H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:nfdc-the-hummicks-20270223@local
-DTSTAMP:20261130T165209Z
-SUMMARY:🫙 Bins: Glass
-DESCRIPTION:Area: The Hummicks.\n\nCollections:\nGlass Box - Glass box (4 w
- eekly).
+DTSTAMP:20261207T165631Z
+SUMMARY:🍽️🫙 Bins: Food\, Glass
+DESCRIPTION:Area: The Hummicks.\n\nCollections:\nFood 23L - Brown food recy
+ cling caddy (weekly).\nGlass Box - Glass box (4 weekly).
 DTSTART;TZID=Europe/London:20270223T070000
 DTEND;TZID=Europe/London:20270223T080000
 TRANSP:TRANSPARENT
@@ -307,13 +262,58 @@ TRIGGER:-PT13H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:nfdc-the-hummicks-20270228@local
-DTSTAMP:20261130T165209Z
+UID:nfdc-the-hummicks-20270226@local
+DTSTAMP:20261207T165631Z
+SUMMARY:♻️ Bins: Recycle
+DESCRIPTION:Area: The Hummicks.\n\nCollections:\nRecycle 240L - Green-lid r
+ ecycle bin (fortnightly).
+DTSTART;TZID=Europe/London:20270226T070000
+DTEND;TZID=Europe/London:20270226T080000
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Put bins out for tomorrow
+TRIGGER:-PT13H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nfdc-the-hummicks-20270301@local
+DTSTAMP:20261207T165631Z
 SUMMARY:🍽️ Bins: Food
 DESCRIPTION:Area: The Hummicks.\n\nCollections:\nFood 23L - Brown food recy
  cling caddy (weekly).
-DTSTART;TZID=Europe/London:20270228T070000
-DTEND;TZID=Europe/London:20270228T080000
+DTSTART;TZID=Europe/London:20270301T070000
+DTEND;TZID=Europe/London:20270301T080000
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Put bins out for tomorrow
+TRIGGER:-PT13H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nfdc-the-hummicks-20270304@local
+DTSTAMP:20261207T165631Z
+SUMMARY:🗑️ Bins: General
+DESCRIPTION:Area: The Hummicks.\n\nCollections:\nGeneral 180L - Black-lid r
+ ubbish bin (fortnightly).
+DTSTART;TZID=Europe/London:20270304T070000
+DTEND;TZID=Europe/London:20270304T080000
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Put bins out for tomorrow
+TRIGGER:-PT13H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nfdc-the-hummicks-20270307@local
+DTSTAMP:20261207T165631Z
+SUMMARY:🍽️ Bins: Food
+DESCRIPTION:Area: The Hummicks.\n\nCollections:\nFood 23L - Brown food recy
+ cling caddy (weekly).
+DTSTART;TZID=Europe/London:20270307T070000
+DTEND;TZID=Europe/London:20270307T080000
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
